@@ -1,0 +1,17 @@
+# Go build output
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+*.log
